@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Reliance Fuel | Better Performance, Every Journey</title>
+  <meta name="description" content="Reliance Fuel. Better Performance, Every Journey.">
+  <meta name="theme-color" content="#0d1420">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="assets/hero-poster.jpg" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500&family=Inter:wght@400;500&display=swap">
+  <link rel="stylesheet" href="assets/site.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" aria-label="Site">
+    <a class="nav__mark" href="#top" aria-label="Reliance Fuel, back to top">Reliance <span>Fuel</span></a>
+    <nav class="nav__links">
+      <a href="#forecourt">Forecourt</a>
+      <a href="#shop">Shop</a>
+      <a href="#details">Details</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- 01 HERO: pinned frame-sequence scrub on capable screens, static poster everywhere else -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="hero__stage">
+        <img class="hero__poster" src="assets/hero-poster.jpg" width="1920" height="1080" alt="Reliance Fuel forecourt at dusk, with the lit canopy and pumps">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__scrim" aria-hidden="true"></div>
+
+        <div class="hero__copy">
+          <p class="eyebrow band" data-a="0" data-b="0.24">Reliance Fuel</p>
+          <h1 id="hero-title" class="display band band--title" data-a="0" data-b="0.24">
+            Reliance <em>Fuel</em>
+          </h1>
+          <p class="band band--text" data-a="0.26" data-b="0.46">
+            The forecourt at dusk, canopy lit, pumps lined up along the lanes.
+          </p>
+          <p class="band band--text" data-a="0.5" data-b="0.72">
+            A shop stands beside the pumps, its shelves lit through the glass.
+          </p>
+          <p class="band band--text band--end" data-a="0.78" data-b="1">
+            <span class="display">Better Performance,</span>
+            <span class="display">Every Journey.</span>
+          </p>
+        </div>
+
+        <p class="hero__cue" aria-hidden="true">Scroll</p>
+      </div>
+    </section>
+
+    <!-- 02 FORECOURT -->
+    <section class="pane pane--split" id="forecourt" aria-labelledby="forecourt-title">
+      <div class="pane__text reveal">
+        <p class="label">01 · Forecourt</p>
+        <h2 id="forecourt-title" class="h2">Pumps under one lit canopy.</h2>
+        <p class="body">
+          The canopy runs the length of the island, and the Reliance name sits high where the drive in begins.
+          Numbered pump islands carry the lane from the road to the bay.
+        </p>
+      </div>
+      <figure class="pane__figure">
+        <div class="parallax" data-speed="-0.08">
+          <img src="assets/frames/f0060.jpg" width="960" height="540" loading="lazy" alt="Pump island under the lit canopy at dusk">
+        </div>
+      </figure>
+    </section>
+
+    <!-- 03 SHOP: sticky split, text stays while the image layer drifts -->
+    <section class="pane pane--sticky" id="shop" aria-labelledby="shop-title">
+      <div class="pane__sticky">
+        <p class="label">02 · Shop</p>
+        <h2 id="shop-title" class="h2">Beside the pumps, lit from within.</h2>
+        <p class="body">
+          The store sits on the same forecourt. Its shelves show through the glass as the lanes fall into the evening.
+        </p>
+      </div>
+      <div class="pane__stack">
+        <figure class="stack__item" data-depth="0.5">
+          <img src="assets/frames/f0180.jpg" width="960" height="540" loading="lazy" alt="Convenience store front beside the pump lanes">
+        </figure>
+        <figure class="stack__item stack__item--inset" data-depth="-0.3">
+          <img src="assets/frames/f0300.jpg" width="960" height="540" loading="lazy" alt="Painted lane arrows leading past the store">
+        </figure>
+      </div>
+    </section>
+
+    <!-- 04 DETAILS: three observations taken only from the footage -->
+    <section class="pane pane--details" id="details" aria-labelledby="details-title">
+      <p class="label reveal">03 · In the footage</p>
+      <h2 id="details-title" class="h2 reveal">Three details that carry the drive.</h2>
+      <ol class="details">
+        <li class="reveal">
+          <span class="details__n">i.</span>
+          <div>
+            <h3 class="h3">The canopy name</h3>
+            <p class="body">The Reliance wordmark is lit high on the canopy edge, readable from the approach.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="details__n">ii.</span>
+          <div>
+            <h3 class="h3">Numbered bays</h3>
+            <p class="body">Pump islands carry numbered signage, so the driver knows which bay to pull into.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <span class="details__n">iii.</span>
+          <div>
+            <h3 class="h3">Painted lanes</h3>
+            <p class="body">Arrows on the concrete mark the path through the forecourt and past the shop.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- 05 CLOSE: ending frame as a layered backdrop -->
+    <section class="pane pane--close" aria-labelledby="close-title">
+      <div class="close__media" aria-hidden="true">
+        <div class="parallax" data-speed="0.12">
+          <img src="assets/frames/f0480.jpg" width="960" height="540" loading="lazy" alt="">
+        </div>
+        <div class="close__veil"></div>
+      </div>
+      <div class="close__copy reveal">
+        <p class="label">Reliance Fuel</p>
+        <h2 id="close-title" class="display close__title">Better Performance, <em>Every Journey.</em></h2>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__mark">Reliance <span>Fuel</span></p>
+    <p class="footer__note">Station locations, products, and offers will be added once supplied.</p>
+    <a class="footer__top" href="#top">Back to top</a>
+  </footer>
+</body>
+</html>
