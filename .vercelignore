@@ -1,0 +1,4 @@
+# Keep the raw source video and review scratch out of the Vercel upload.
+1000290883_gwr_video_mvp.mp4
+review/
+*.md
