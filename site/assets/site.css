@@ -105,11 +105,11 @@ figure { margin: 0; }
 .hero { position: relative; height: auto; background: var(--ink); color: var(--paper); }
 .hero__stage { position: relative; height: 100svh; min-height: 560px; overflow: hidden; }
 .hero__poster,
-.hero__canvas {
+.hero__video {
   position: absolute; inset: 0; width: 100%; height: 100%;
   object-fit: cover; object-position: 60% 55%;
 }
-.hero__canvas { display: none; }
+.hero__video { display: none; transform: scale(var(--vs, 1)); transform-origin: 60% 55%; will-change: transform; }
 .hero__scrim {
   position: absolute; inset: 0; pointer-events: none;
   background: linear-gradient(180deg, rgba(13,20,32,0.55) 0%, rgba(13,20,32,0.05) 38%, rgba(13,20,32,0.25) 70%, rgba(13,20,32,0.8) 100%);
@@ -152,11 +152,12 @@ figure { margin: 0; }
 /* Scrub mode (desktop, motion allowed): pinned sticky stage over a tall track */
 .is-scrub .hero { height: 420vh; }
 .is-scrub .hero__stage { position: sticky; top: 0; height: 100vh; min-height: 0; padding: 0; display: block; min-height: 560px; }
-.is-scrub .hero__canvas { display: block; }
-.is-scrub .hero__copy { position: absolute; left: var(--gutter); right: var(--gutter); bottom: clamp(56px, 12vh, 120px); padding: 0; display: grid; }
+.is-scrub .hero__video { display: block; }
+.is-scrub .hero__copy { position: absolute; left: var(--gutter); right: var(--gutter); bottom: clamp(56px, 12vh, 120px); padding: 0; display: grid; transform: translate3d(0, var(--py, 0px), 0); will-change: transform; }
 .is-scrub .hero__copy > * { display: block; }
 .is-scrub .hero__copy .band { grid-area: 1 / 1; opacity: var(--a, 0); transform: translate3d(0, calc((1 - var(--a, 0)) * 18px), 0); will-change: opacity, transform; }
 .is-scrub .hero__copy .band--title { opacity: var(--a, 0); }
+.is-scrub .hero__copy .eyebrow { position: absolute; left: 0; bottom: 100%; margin-bottom: 1.1rem; }
 .is-scrub .hero__cue { display: block; }
 .is-scrub .hero__poster { transition: opacity 0.6s var(--ease); }
 .is-scrub .hero.is-ready .hero__poster { opacity: 0; }
@@ -251,6 +252,6 @@ figure { margin: 0; }
   }
   .parallax, .stack__item img { transform: none !important; }
   .reveal { opacity: 1; transform: none; }
-  .hero__canvas { display: none !important; }
+  .hero__video { display: none !important; }
   .hero__poster { opacity: 1 !important; }
 }

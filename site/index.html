@@ -26,11 +26,11 @@
   </header>
 
   <main id="main">
-    <!-- 01 HERO: pinned frame-sequence scrub on capable screens, static poster everywhere else -->
+    <!-- 01 HERO: pinned MP4 scrub on all screens; poster and stacked copy when reduced motion is on -->
     <section class="hero" id="top" aria-labelledby="hero-title">
       <div class="hero__stage">
         <img class="hero__poster" src="assets/hero-poster.jpg" width="1920" height="1080" alt="Reliance Fuel forecourt at dusk, with the lit canopy and pumps">
-        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <video id="hero-video" class="hero__video" data-src="assets/hero-scrub.mp4" muted playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="hero__scrim" aria-hidden="true"></div>
 
         <div class="hero__copy">
@@ -66,7 +66,7 @@
       </div>
       <figure class="pane__figure">
         <div class="parallax" data-speed="-0.08">
-          <img src="assets/frames/f0060.jpg" width="960" height="540" loading="lazy" alt="Pump island under the lit canopy at dusk">
+          <img src="assets/stills/canopy.jpg" width="960" height="540" loading="lazy" alt="Pump island under the lit canopy at dusk">
         </div>
       </figure>
     </section>
@@ -82,10 +82,10 @@
       </div>
       <div class="pane__stack">
         <figure class="stack__item" data-depth="0.5">
-          <img src="assets/frames/f0180.jpg" width="960" height="540" loading="lazy" alt="Convenience store front beside the pump lanes">
+          <img src="assets/stills/shop.jpg" width="960" height="540" loading="lazy" alt="Convenience store front beside the pump lanes">
         </figure>
         <figure class="stack__item stack__item--inset" data-depth="-0.3">
-          <img src="assets/frames/f0300.jpg" width="960" height="540" loading="lazy" alt="Painted lane arrows leading past the store">
+          <img src="assets/stills/lanes.jpg" width="960" height="540" loading="lazy" alt="Painted lane arrows leading past the store">
         </figure>
       </div>
     </section>
@@ -123,7 +123,7 @@
     <section class="pane pane--close" aria-labelledby="close-title">
       <div class="close__media" aria-hidden="true">
         <div class="parallax" data-speed="0.12">
-          <img src="assets/frames/f0480.jpg" width="960" height="540" loading="lazy" alt="">
+          <img src="assets/stills/ending.jpg" width="960" height="540" loading="lazy" alt="">
         </div>
         <div class="close__veil"></div>
       </div>
